@@ -14,4 +14,6 @@ Instead, I saw this:
 Couldn't find synaptics properties. No synaptics driver loaded?
 ```
 
+This page is helpful: http://askubuntu.com/questions/397034/touchpad-disabled-and-cursor-invisible-with-touchscreen-laptop-on-13-10
+
 I'm not sure what this means...
